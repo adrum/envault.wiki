@@ -142,31 +142,11 @@ Next, we will need to push the updated environment file back up to our staging e
 vapor env:push staging
 ```
 
-## Creating Your Owner Account
-
-To get started using Envault, you will need to create a default owner account. You will not be able to run the normal `php artisan make:user` command for your Vapor deployment. Instead, you will utilize a special version of the command which you can call from your project's dashboard in Vapor.
-
-First, you will need to add the following to your `.env.staging` file:
-
-```
-USER_EMAIL=
-USER_FIRST_NAME=
-USER_LAST_NAME=
-```
-
-_Be sure to supply your own values here._
-
-Navigate back to your project's dashboard and click the commands tab (see the section on setting up a database). Enter the following command and click the run button:
-
-```
-php artisan make:user -no
-```
-
 ## Deploying Envault to Vapor
 
 Now that you have taken care of the setup, deploying Envault to Vapor is relatively painless. In fact, it is as simple as running `vapor deploy staging` from your terminal.
 
-The deployment process can take a few minutes at first. Once it finishes, you will have a unique URL which you can use to access your Envault. At this point, your Envault is ready to use! You can begin by entering the email you used for your default owner account and clicking the continue button. You will receive your special code which will sign you in to the application.
+The deployment process can take a few minutes at first. Once it finishes, you will have a unique URL which you can use to access your Envault. At this point, your Envault is ready to use! You can begin by setting up your first account.
 
 Congratulations! You have just deployed your own instance of Envault to a serverless environment using Laravel Vapor 🎉
 
