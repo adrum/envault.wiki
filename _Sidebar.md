@@ -1,18 +1,21 @@
 ### The Basics
+
 - [Introduction](https://vimeo.com/414894566)
-- [Creating a new app](https://github.com/envault/envault/wiki/Creating-an-app)
-- [Creating a new variable](https://github.com/envault/envault/wiki/Creating-a-new-variable)
-- [Syncing to your local .env](https://github.com/envault/envault/wiki/Syncing-to-your-local-.env)
-- [Update a variable](https://github.com/envault/envault/wiki/Update-a-variable)
+- [Creating a new app](https://github.com/adrum/envault/wiki/Creating-an-app)
+- [Creating a new variable](https://github.com/adrum/envault/wiki/Creating-a-new-variable)
+- [Syncing to your local .env](https://github.com/adrum/envault/wiki/Syncing-to-your-local-.env)
+- [Update a variable](https://github.com/adrum/envault/wiki/Update-a-variable)
 
 ### Diving Deeper
-- [Importing variables from .env format](https://github.com/envault/envault/wiki/Importing-variables-from-.env-format)
-- [Rolling back a variable to a previous version](https://github.com/envault/envault/wiki/Rolling-back-a-variable-to-a-previous-version)
-- [Managing Slack notifications](https://github.com/envault/envault/wiki/Managing-Slack-notifications)
-- [Update an app](https://github.com/envault/envault/wiki/Update-an-app)
+
+- [Importing variables from .env format](https://github.com/adrum/envault/wiki/Importing-variables-from-.env-format)
+- [Rolling back a variable to a previous version](https://github.com/adrum/envault/wiki/Rolling-back-a-variable-to-a-previous-version)
+- [Managing Slack notifications](https://github.com/adrum/envault/wiki/Managing-Slack-notifications)
+- [Update an app](https://github.com/adrum/envault/wiki/Update-an-app)
 
 ### Users and Permissions
-- [Creating a new user](https://github.com/envault/envault/wiki/Creating-a-new-user)
-- [Managing a user's permissions](https://github.com/envault/envault/wiki/Managing-a-user's-permissions)
-- [Managing an app's collaborators](https://github.com/envault/envault/wiki/Managing-an-app's-collaborators)
-- [Updating a user's details](https://github.com/envault/envault/wiki/Updating-a-user's-details)
+
+- [Creating a new user](https://github.com/adrum/envault/wiki/Creating-a-new-user)
+- [Managing a user's permissions](https://github.com/adrum/envault/wiki/Managing-a-user's-permissions)
+- [Managing an app's collaborators](https://github.com/adrum/envault/wiki/Managing-an-app's-collaborators)
+- [Updating a user's details](https://github.com/adrum/envault/wiki/Updating-a-user's-details)
