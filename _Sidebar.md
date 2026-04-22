@@ -11,6 +11,7 @@
 - [Importing variables from .env format](https://github.com/adrum/envault/wiki/Importing-variables-from-.env-format)
 - [Rolling back a variable to a previous version](https://github.com/adrum/envault/wiki/Rolling-back-a-variable-to-a-previous-version)
 - [Managing Slack notifications](https://github.com/adrum/envault/wiki/Managing-Slack-notifications)
+- [Managing environments](https://github.com/adrum/envault/wiki/Managing-environments)
 - [Update an app](https://github.com/adrum/envault/wiki/Update-an-app)
 
 ### Users and Permissions
