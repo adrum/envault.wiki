@@ -14,6 +14,12 @@
 - [Managing environments](https://github.com/adrum/envault/wiki/Managing-environments)
 - [Update an app](https://github.com/adrum/envault/wiki/Update-an-app)
 
+### Authentication
+
+- [Email Code](https://github.com/adrum/envault/wiki/Email-Code)
+- [Passwords](https://github.com/adrum/envault/wiki/Passwords)
+- [SSO](https://github.com/adrum/envault/wiki/SSO)
+
 ### Users and Permissions
 
 - [Creating a new user](https://github.com/adrum/envault/wiki/Creating-a-new-user)
