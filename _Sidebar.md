@@ -26,3 +26,8 @@
 - [Managing a user's permissions](https://github.com/adrum/envault/wiki/Managing-a-user's-permissions)
 - [Managing an app's collaborators](https://github.com/adrum/envault/wiki/Managing-an-app's-collaborators)
 - [Updating a user's details](https://github.com/adrum/envault/wiki/Updating-a-user's-details)
+
+### API
+
+- [API overview](https://github.com/adrum/envault/wiki/API-overview)
+- [Kubernetes External Secrets](https://github.com/adrum/envault/wiki/Kubernetes-External-Secrets)
