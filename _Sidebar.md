@@ -9,6 +9,7 @@
 ### Diving Deeper
 
 - [Importing variables from .env format](https://github.com/adrum/envault/wiki/Importing-variables-from-.env-format)
+- [JSON mode for .NET config](https://github.com/adrum/envault/wiki/JSON-mode-for-.NET-config)
 - [Rolling back a variable to a previous version](https://github.com/adrum/envault/wiki/Rolling-back-a-variable-to-a-previous-version)
 - [Managing Slack notifications](https://github.com/adrum/envault/wiki/Managing-Slack-notifications)
 - [Managing environments](https://github.com/adrum/envault/wiki/Managing-environments)
